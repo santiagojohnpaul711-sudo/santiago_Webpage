@@ -1,40 +1,166 @@
 <!DOCTYPE html>
-<html lang="en">
+<html>
 <head>
-    <meta charset="UTF-8">
-    <title>FitTune</title>
+    <title>FitTune Gym</title>
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
-    <header id="top">
-        <h1>FitTune</h1>
-        <p>don't stop hanggat di kapa masarap.</p>
+
+    <header>
+        <h2>FitTune Gym</h2>
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#rates">Rates</a>
+            <a href="#schedule">Schedule</a>
+            <a href="#coaches">Coaches</a>
+            <a href="#contact">Contact</a>
+        </nav>
     </header>
-    <nav>
-        <a href="#Home">Home</a>
-        <a href="#About Us">About Us</a>
-        <a href="#Services /Rates">Services /Rates</a>
-        <a href="#Schedule">Schedule</a>
-        <a href="#Contact Us">Contact Us</a>
-    </nav>
-    <main>
-        <section id="Home">
-            <h3>Register and join us now!</h2>
-            <form>
-                <label for="fullname">Full name</label>
-                <input type="text" id="fullname" name="fullname">
-                <label for="email">Email</label>
-                <input type="email" id="email" name="email">
-                <input type="submit" value="Join">
-            </form>
-        </section>
-        <section id="About Us">
-            <p>FitTune Gym is an emerging fitness center in Valencia City, Bukidnon, known for its vibrant
-              energy, modern strength and conditioning equipment, and dynamic community. It currently
-              relies on walk-ins and social media updates to reach customers.
-              This proposal outlines the strategy, design, and development plan for a custom, mobile-
-              responsive landing page and information website. The platform will connect local fitness
-              enthusiasts with the gym and streamline membership inquiries, class scheduling, and
-              promotions ahead of the December 2026 launch.</p>
-        </section>
-    </main>
+
+    <section id="home" class="home">
+        <h1>FitTune Gym</h1>
+        <h3>DON'T STOP HANGGAT HINDI KAPA MASARAP!</h3>
+        <p>Valencia City's place for training, good equipment, and a strong community.</p>
+        <a href="#contact" class="button">Register now!</a>
+    </section>
+
+    <section id="about">
+        <h2>About Us</h2>
+        <p>
+            FitTune Gym is in Valencia City, Bukidnon (near Sait school, same building as Tamia Cafe, 3rd floor).
+            Whether you are a beginner or an experienced athlete, we have what you need.
+        </p>
+        <ul style="list-style: none; padding: 0;">
+            <li>Modern strength and conditioning equipment</li>
+            <li>Functional training and turf zones</li>
+            <li>Group fitness and dance classes</li>
+            <li>Friendly coaches and staff</li>
+        </ul>
+        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=800&auto=format&fit=crop" alt="Gym">
+    </section>
+
+    <section id="rates">
+        <h2>Membership Rates</h2>
+
+        <div class="box">
+            <h3>Daily Pass</h3>
+            <p class="price">₱100</p>
+            <p>per visit</p>
+            <p>Full gym access<br>Locker and shower use</p>
+        </div>
+
+        <div class="box">
+            <h3>Monthly Regular</h3>
+            <p class="price">₱700</p>
+            <p>per month</p>
+            <p>Unlimited entry<br>Free fitness assessment<br>Group workouts</p>
+        </div>
+
+        <div class="box">
+            <h3>Yearly Membership</h3>
+            <p class="price">₱300</p>
+            <p>per year</p>
+            <p>Member registry<br>Event privileges<br>Workshop discounts</p>
+        </div>
+
+        <div class="box">
+            <h3>VIP Personal Coach</h3>
+            <p class="price">₱2,200</p>
+            <p>per month</p>
+            <p>All Monthly perks<br>Personal coach<br>Custom nutrition and workout program</p>
+        </div>
+    </section>
+
+    <section id="schedule">
+        <h2>Class Schedule</h2>
+        <table>
+            <tr>
+                <th>Time</th>
+                <th>Monday</th>
+                <th>Wednesday</th>
+                <th>Friday</th>
+                <th>Saturday</th>
+            </tr>
+            <tr>
+                <td>6:00 AM</td>
+                <td>Morning Power HIIT</td>
+                <td>Core & Conditioning</td>
+                <td>Morning Power HIIT</td>
+                <td>Weekend Bootcamp</td>
+            </tr>
+            <tr>
+                <td>5:30 PM</td>
+                <td>Strength & Hypertrophy</td>
+                <td>Zumba / Dance Fitness</td>
+                <td>Functional Circuit</td>
+                <td>Open Community Workout</td>
+            </tr>
+            <tr>
+                <td>7:00 PM</td>
+                <td>Advanced Lifting Lab</td>
+                <td>Kettlebell & Core</td>
+                <td>Endurance Conditioning</td>
+                <td>-</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="coaches">
+        <h2>Our Coaches</h2>
+
+        <div class="box">
+            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=600&auto=format&fit=crop" alt="Coach JD" width="180">
+            <h3>Coach JD</h3>
+            <p>Head Strength & Conditioning</p>
+        </div>
+
+        <div class="box">
+            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600&auto=format&fit=crop" alt="Coach Loyd" width="180">
+            <h3>Coach Loyd</h3>
+            <p>HIIT & Group Fitness</p>
+        </div>
+
+        <div class="box">
+            <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=600&auto=format&fit=crop" alt="Coach Sarah" width="180">
+            <h3>Coach Sarah</h3>
+            <p>Functional Training & Mobility</p>
+        </div>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Us</h2>
+        <p>3rd Floor, Tamia Cafe Building, near Sait School, Valencia City, Bukidnon</p>
+        <p>Open Monday - Saturday: 5:00 AM - 10:00 PM (Sunday closed)</p>
+        <p>Phone: +63 917 123 4567 / (088) 123-4568</p>
+        <p>Email: inquiries@fittunegym.com</p>
+
+        <form onsubmit="alert('Thank you! We will contact you soon.'); return false;">
+            <label>Full Name</label>
+            <input type="text" required>
+
+            <label>Contact Number</label>
+            <input type="text" required>
+
+            <label>Inquiry Type</label>
+            <select>
+                <option>Free Day Pass</option>
+                <option>Monthly Regular (₱700)</option>
+                <option>Yearly Membership (₱300)</option>
+                <option>VIP Personal Coach (₱2,200)</option>
+                <option>General Question</option>
+            </select>
+
+            <label>Message</label>
+            <textarea rows="4"></textarea>
+
+            <button type="submit">Submit</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 FitTune Gym, Valencia City, Bukidnon. Prepared by John Paul T. Santiago.</p>
+    </footer>
+
+</body>
+</html>

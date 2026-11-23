@@ -1,0 +1,120 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #121212;
+    color: white;
+    margin: 0;
+}
+
+/* header */
+header {
+    background-color: black;
+    padding: 15px;
+    text-align: center;
+}
+
+header h2 {
+    color: #ccff00;
+    margin: 0 0 10px 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #ccff00;
+}
+
+/* sections */
+section {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+h1 {
+    color: #ccff00;
+}
+
+h2 {
+    color: #ccff00;
+}
+
+.home {
+    background-color: #222;
+    padding: 80px 20px;
+}
+
+.button {
+    background-color: #ccff00;
+    color: black;
+    padding: 10px 20px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+img {
+    width: 300px;
+}
+
+/* rates */
+.box {
+    background-color: #1e1e1e;
+    border: 1px solid #ccff00;
+    width: 200px;
+    padding: 15px;
+    margin: 10px;
+    display: inline-block;
+    vertical-align: top;
+}
+
+.price {
+    color: #ccff00;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+/* schedule table */
+table {
+    margin: auto;
+    border-collapse: collapse;
+}
+
+th, td {
+    border: 1px solid gray;
+    padding: 10px;
+}
+
+th {
+    background-color: #ccff00;
+    color: black;
+}
+
+/* contact form */
+form {
+    width: 300px;
+    margin: auto;
+    text-align: left;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+}
+
+button {
+    background-color: #ccff00;
+    border: none;
+    padding: 10px;
+    width: 100%;
+    font-weight: bold;
+}
+
+footer {
+    background-color: black;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}

@@ -1,166 +1,211 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>FitTune Gym</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitTune Gym | Valencia City, Bukidnon</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Oswald:wght@700&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+
     <header>
-        <h2>FitTune Gym</h2>
-        <nav>
-            <a href="#home">Home</a>
-            <a href="#about">About</a>
-            <a href="#rates">Rates</a>
-            <a href="#schedule">Schedule</a>
-            <a href="#coaches">Coaches</a>
-            <a href="#contact">Contact</a>
-        </nav>
+        <div class="wrap nav-bar">
+            <a href="#home" class="logo">FITTUNE <span>GYM</span></a>
+            <nav>
+                <a href="#home" class="active">Home</a>
+                <a href="#about">About</a>
+                <a href="#rates">Rates</a>
+                <a href="#schedule">Schedule</a>
+                <a href="#coaches">Coaches</a>
+                <a href="#contact">Contact</a>
+            </nav>
+        </div>
     </header>
 
-    <section id="home" class="home">
-        <h1>FitTune Gym</h1>
-        <h3>DON'T STOP HANGGAT HINDI KAPA MASARAP!</h3>
-        <p>Valencia City's place for training, good equipment, and a strong community.</p>
-        <a href="#contact" class="button">Register now!</a>
-    </section>
 
-    <section id="about">
-        <h2>About Us</h2>
-        <p>
-            FitTune Gym is in Valencia City, Bukidnon (near Sait school, same building as Tamia Cafe, 3rd floor).
-            Whether you are a beginner or an experienced athlete, we have what you need.
-        </p>
-        <ul style="list-style: none; padding: 0;">
-            <li>Modern strength and conditioning equipment</li>
-            <li>Functional training and turf zones</li>
-            <li>Group fitness and dance classes</li>
-            <li>Friendly coaches and staff</li>
-        </ul>
-        <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=800&auto=format&fit=crop" alt="Gym">
-    </section>
-
-    <section id="rates">
-        <h2>Membership Rates</h2>
-
-        <div class="box">
-            <h3>Daily Pass</h3>
-            <p class="price">₱100</p>
-            <p>per visit</p>
-            <p>Full gym access<br>Locker and shower use</p>
-        </div>
-
-        <div class="box">
-            <h3>Monthly Regular</h3>
-            <p class="price">₱700</p>
-            <p>per month</p>
-            <p>Unlimited entry<br>Free fitness assessment<br>Group workouts</p>
-        </div>
-
-        <div class="box">
-            <h3>Yearly Membership</h3>
-            <p class="price">₱300</p>
-            <p>per year</p>
-            <p>Member registry<br>Event privileges<br>Workshop discounts</p>
-        </div>
-
-        <div class="box">
-            <h3>VIP Personal Coach</h3>
-            <p class="price">₱2,200</p>
-            <p>per month</p>
-            <p>All Monthly perks<br>Personal coach<br>Custom nutrition and workout program</p>
+    <section id="home" class="hero">
+        <div class="wrap hero-box">
+            <span class="badge">VALENCIA CITY, BUKIDNON</span>
+            <h1>FITTUNE <span>GYM</span></h1>
+            <h3>Tuning Your Fitness Journey Up!</h3>
+            <p>Valencia City's premier destination for heavy lifting, functional conditioning, and a supportive training community.</p>
+            <a href="#contact" class="btn" onclick="pickPlan('Free Day Pass')">Claim Your Free Trial</a>
+            <a href="#rates" class="btn btn-outline">View Memberships</a>
         </div>
     </section>
 
-    <section id="schedule">
-        <h2>Class Schedule</h2>
-        <table>
-            <tr>
-                <th>Time</th>
-                <th>Monday</th>
-                <th>Wednesday</th>
-                <th>Friday</th>
-                <th>Saturday</th>
-            </tr>
-            <tr>
-                <td>6:00 AM</td>
-                <td>Morning Power HIIT</td>
-                <td>Core & Conditioning</td>
-                <td>Morning Power HIIT</td>
-                <td>Weekend Bootcamp</td>
-            </tr>
-            <tr>
-                <td>5:30 PM</td>
-                <td>Strength & Hypertrophy</td>
-                <td>Zumba / Dance Fitness</td>
-                <td>Functional Circuit</td>
-                <td>Open Community Workout</td>
-            </tr>
-            <tr>
-                <td>7:00 PM</td>
-                <td>Advanced Lifting Lab</td>
-                <td>Kettlebell & Core</td>
-                <td>Endurance Conditioning</td>
-                <td>-</td>
-            </tr>
-        </table>
-    </section>
 
-    <section id="coaches">
-        <h2>Our Coaches</h2>
-
-        <div class="box">
-            <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=600&auto=format&fit=crop" alt="Coach JD" width="180">
-            <h3>Coach JD</h3>
-            <p>Head Strength & Conditioning</p>
-        </div>
-
-        <div class="box">
-            <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600&auto=format&fit=crop" alt="Coach Loyd" width="180">
-            <h3>Coach Loyd</h3>
-            <p>HIIT & Group Fitness</p>
-        </div>
-
-        <div class="box">
-            <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=600&auto=format&fit=crop" alt="Coach Sarah" width="180">
-            <h3>Coach Sarah</h3>
-            <p>Functional Training & Mobility</p>
+    <section id="about" class="sec">
+        <div class="wrap grid-2">
+            <div>
+                <span class="tag">WHO WE ARE</span>
+                <h2>Built for Beginners & Athletes Alike</h2>
+                <p>Located right in the heart of <strong>Valencia City, Bukidnon</strong> (near Sait School, 3rd floor of the Tamia Cafe building), FitTune Gym combines top-tier equipment with an energetic, welcoming environment.</p>
+                <ul class="checks">
+                    <li>Modern strength and conditioning equipment</li>
+                    <li>Functional training and indoor turf zones</li>
+                    <li>High-energy group fitness and dance classes</li>
+                    <li>Certified, friendly coaches and staff</li>
+                </ul>
+            </div>
+            <img src="https://images.unsplash.com/photo-1540497077202-7c8a3999166f?q=80&w=900&auto=format&fit=crop" alt="FitTune Gym">
         </div>
     </section>
 
-    <section id="contact">
-        <h2>Contact Us</h2>
-        <p>3rd Floor, Tamia Cafe Building, near Sait School, Valencia City, Bukidnon</p>
-        <p>Open Monday - Saturday: 5:00 AM - 10:00 PM (Sunday closed)</p>
-        <p>Phone: +63 917 123 4567 / (088) 123-4568</p>
-        <p>Email: inquiries@fittunegym.com</p>
 
-        <form onsubmit="alert('Thank you! We will contact you soon.'); return false;">
-            <label>Full Name</label>
-            <input type="text" required>
-
-            <label>Contact Number</label>
-            <input type="text" required>
-
-            <label>Inquiry Type</label>
-            <select>
-                <option>Free Day Pass</option>
-                <option>Monthly Regular (₱700)</option>
-                <option>Yearly Membership (₱300)</option>
-                <option>VIP Personal Coach (₱2,200)</option>
-                <option>General Question</option>
-            </select>
-
-            <label>Message</label>
-            <textarea rows="4"></textarea>
-
-            <button type="submit">Submit</button>
-        </form>
+    <section id="rates" class="sec dark">
+        <div class="wrap">
+            <div class="head">
+                <span class="tag">PRICING PLANS</span>
+                <h2>Membership Rates</h2>
+                <p>Flexible options designed to match your schedule and fitness goals.</p>
+            </div>
+            <div class="grid-4">
+                <div class="card">
+                    <h3>Daily Pass</h3>
+                    <div class="price">₱100<span>/visit</span></div>
+                    <ul>
+                        <li>Full gym floor access</li>
+                        <li>Locker and shower use</li>
+                        <li>No commitment required</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline full" onclick="pickPlan('Free Day Pass')">Try a Day Pass</a>
+                </div>
+                <div class="card">
+                    <h3>Yearly Membership</h3>
+                    <div class="price">₱300<span>/year</span></div>
+                    <ul>
+                        <li>Official member registry</li>
+                        <li>Special gym event privileges</li>
+                        <li>Exclusive workshop discounts</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline full" onclick="pickPlan('Yearly Membership (₱300)')">Register Yearly</a>
+                </div>
+                <div class="card">
+                    <h3>Monthly Regular</h3>
+                    <div class="price">₱700<span>/month</span></div>
+                    <ul>
+                        <li>Unlimited daily gym entry</li>
+                        <li>Free initial fitness assessment</li>
+                        <li>Access to group workouts</li>
+                        <li>Locker and shower use</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline full" onclick="pickPlan('Monthly Regular (₱700)')">Join Monthly</a>
+                </div>
+                <div class="card">
+                    <h3>VIP Personal Coach</h3>
+                    <div class="price">₱2,200<span>/month</span></div>
+                    <ul>
+                        <li>All Monthly Regular perks</li>
+                        <li>Dedicated 1-on-1 personal coach</li>
+                        <li>Custom workout & nutrition plan</li>
+                    </ul>
+                    <a href="#contact" class="btn btn-outline full" onclick="pickPlan('VIP Personal Coach (₱2,200)')">Go VIP</a>
+                </div>
+            </div>
+        </div>
     </section>
+
+
+    <section id="schedule" class="sec">
+        <div class="wrap">
+            <div class="head">
+                <span class="tag">WEEKLY TIMETABLE</span>
+                <h2>Class Schedule</h2>
+                <p>Push your limits with our coach-led group sessions.</p>
+            </div>
+            <div class="table-box">
+                <table>
+                    <tr><th>Time</th><th>Monday</th><th>Wednesday</th><th>Friday</th><th>Saturday</th></tr>
+                    <tr><td class="lime">6:00 AM</td><td>Morning Power HIIT</td><td>Core & Conditioning</td><td>Morning Power HIIT</td><td>Weekend Bootcamp</td></tr>
+                    <tr><td class="lime">5:30 PM</td><td>Strength & Hypertrophy</td><td>Zumba / Dance Fitness</td><td>Functional Circuit</td><td>Open Community Workout</td></tr>
+                    <tr><td class="lime">7:00 PM</td><td>Advanced Lifting Lab</td><td>Kettlebell & Core</td><td>Endurance Conditioning</td><td><em>Rest / Open Gym</em></td></tr>
+                </table>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="coaches" class="sec dark">
+        <div class="wrap">
+            <div class="head">
+                <span class="tag">MEET THE TEAM</span>
+                <h2>Our Coaches</h2>
+                <p>Dedicated professionals ready to guide every rep of your transformation.</p>
+            </div>
+            <div class="grid-3">
+                <div class="coach">
+                    <img src="https://images.unsplash.com/photo-1583454110551-21f2fa2afe61?q=80&w=600&auto=format&fit=crop" alt="Coach JD">
+                    <h3>Coach JD</h3><p>Head Strength & Conditioning</p>
+                </div>
+                <div class="coach">
+                    <img src="https://images.unsplash.com/photo-1581009146145-b5ef050c2e1e?q=80&w=600&auto=format&fit=crop" alt="Coach Loyd">
+                    <h3>Coach Loyd</h3><p>HIIT & Group Fitness</p>
+                </div>
+                <div class="coach">
+                    <img src="https://images.unsplash.com/photo-1534367507873-d2d7e24c797f?q=80&w=600&auto=format&fit=crop" alt="Coach Sarah">
+                    <h3>Coach Sarah</h3><p>Functional Training & Mobility</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contact" class="sec">
+        <div class="wrap grid-2">
+            <div>
+                <span class="tag">GET STARTED TODAY</span>
+                <h2>Visit or Message Us</h2>
+                <p>Drop by for a tour or claim your free trial session using the form.</p>
+                <p><strong class="lime">Location:</strong><br>3rd Floor, Tamia Cafe Building, near Sait School, Valencia City, Bukidnon</p>
+                <p><strong class="lime">Hours:</strong><br>Monday – Saturday: 6:00 AM – 9:00 PM (Sunday Closed)</p>
+                <p><strong class="lime">Phone:</strong><br>+63 917 123 4567 / (088) 123-4568</p>
+                <p><strong class="lime">Email:</strong><br>inquiries@fittunegym.com</p>
+            </div>
+
+
+            <form class="card" onsubmit="event.preventDefault(); document.getElementById('msg').style.display='block'; this.reset();">
+                <label>Full Name</label>
+                <input type="text" placeholder="Juan Dela Cruz" required>
+                <label>Contact Number</label>
+                <input type="tel" placeholder="0917 123 4567" required>
+                <label>Inquiry Type</label>
+                <select id="plan">
+                    <option>Free Day Pass</option>
+                    <option>Yearly Membership (₱300)</option>
+                    <option>Monthly Regular (₱700)</option>
+                    <option>VIP Personal Coach (₱2,200)</option>
+                    <option>General Question</option>
+                </select>
+                <label>Message (Optional)</label>
+                <textarea rows="3" placeholder="Tell us about your fitness goals..."></textarea>
+                <button type="submit" class="btn full">Submit Inquiry</button>
+                <p id="msg" class="lime" style="display:none; margin-top:10px;">Thank you! We will contact you shortly.</p>
+            </form>
+        </div>
+    </section>
+
 
     <footer>
         <p>&copy; 2026 FitTune Gym, Valencia City, Bukidnon. Prepared by John Paul T. Santiago.</p>
     </footer>
+
+
+    <script>
+        const links = document.querySelectorAll('nav a');
+        const secs = document.querySelectorAll('section');
+        const pickPlan = p => document.getElementById('plan').value = p;
+
+
+        window.addEventListener('scroll', () => {
+            let id = '';
+            secs.forEach(s => { if (scrollY >= s.offsetTop - 120) id = s.id; });
+            links.forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + id));
+        });
+    </script>
+
 
 </body>
 </html>
